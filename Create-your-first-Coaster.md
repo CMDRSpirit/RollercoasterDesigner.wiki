@@ -1,3 +1,5 @@
+## Initial Setup
+
 We start by creating a new empty game object and attach the `CoasterTrack` Script to it. Next, we add a `Default Track Description` and `Default Track Material` to the script.
 
 ![image](https://user-images.githubusercontent.com/33422437/213483589-933a1fc6-268b-4e03-b43c-c3560098c0a1.png)
@@ -19,6 +21,8 @@ To add or remove a position node, we can press `+ Node` or `- Node` respectively
 For this example, we make a 10m section.
 
 ![image](https://user-images.githubusercontent.com/33422437/213487334-825a27b0-d434-48b8-bd41-e1be646ad339.png)
+
+## Curve
 
 ### TODO
 - Track completion
