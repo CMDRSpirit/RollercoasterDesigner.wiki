@@ -1,4 +1,3 @@
-# Getting Started
 In order to create a rollercoaster, we need to look into how the API system works.
 Generally the coaster is composed of a `CoasterTrack` and `ATrackController`.
 
