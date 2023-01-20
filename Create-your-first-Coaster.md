@@ -97,7 +97,7 @@ The first one triggeres entering the section and the second one stopping when th
 
 # Coaster Train
 A `Coaster Train` resembles a single train running multiple cars on the track. An example train is provided. Important values to set are the following: 
-- `Enable Phyiscs`: Defines if the train is affected by the track.
+- `Enable Physics`: Defines if the train is affected by physics and the track.
 - `Roll Coefficient`: Defines the rolling resistance of the train.
 - `Axis Definitions`: Define where the wheel axis are positioned on the track relative to the previous axis.
 
