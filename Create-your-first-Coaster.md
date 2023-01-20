@@ -49,7 +49,17 @@ After that we can press `Close Track` when selecting the `Coaster Track` and sha
 ![image](https://user-images.githubusercontent.com/33422437/213659518-f6d33b27-e392-457d-9818-d906261f6c00.png)
 
 ## Track types
-After the track is finished, we can change the different segment types to define where the station, brakes, ie. are.
+After the track is finished, we can change the different segment types to define where the station, brakes, ie. are. To do this, we select the corresponding `Track Section` and change the `Track Desc` object. The library provides some that can be used ("SimpleTrackLift, ..."). Correctly doing this will result int he track being colorcoded the following way.
+
+![image](https://user-images.githubusercontent.com/33422437/213660130-f1dbeb61-4e4f-4bcf-acd0-5690f3792271.png)
+
+Yellow is the station, purple the lifthill, green the main track and orange the brake run. After the brake run, we use a lifthill segment to transport the train back to the station.
+
+Now we can click `Generate Track Mesh` to get a 3D model of the track.
+
+![image](https://user-images.githubusercontent.com/33422437/213660474-a8145959-e2ad-40ef-8486-84500dec42ed.png)
+
+
 
 
 ### TODO
