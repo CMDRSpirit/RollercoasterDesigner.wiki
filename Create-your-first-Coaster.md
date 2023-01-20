@@ -1,4 +1,4 @@
-## Initial Setup
+# Track Building
 
 We start by creating a new empty game object and attach the `CoasterTrack` Script to it. Next, we add a `Default Track Description` and `Default Track Material` to the script.
 
@@ -60,8 +60,36 @@ Now we can click `Generate Track Mesh` to get a 3D model of the track.
 ![image](https://user-images.githubusercontent.com/33422437/213660474-a8145959-e2ad-40ef-8486-84500dec42ed.png)
 
 
+# Track Controller
+To control our coaster, we use the `Simple Track Controller` component and add it to the same game object as the `Coaster Track`.
+It it our task to define the `Block Sections` and `Sensor Events` of the coaster. Setup the `Block Sections` the following way, so the trains will come to a complete stop at the brake run when the station is occupied.
 
+![image](https://user-images.githubusercontent.com/33422437/213661932-f4ab5bc2-2fe4-4e27-b29d-5573d4dbecef.png)
 
-### TODO
-- Track controller
-- Trains
+Alternatively, you can also set `TrackSection_4` as its own block at the end, stopping trains there.
+
+## Sensor Events
+Currently, the coaster would not operate. Sensor events are needed to tell the `Track Controller` if a train has passed a certain point. For every `Block Section`, we need to add two sensors, one where the train enters (`TRAIN_ENTER`) and one where the train can be stopped if needed (`BLOCK_CHECK`). By adding a ensor event using the "+" button in the inspector, we get a yellow sphere in the 3D view with an arrow to move it along the track.
+
+For the station, we configure the sensors the following way.
+
+![image](https://user-images.githubusercontent.com/33422437/213663188-3e4e76fb-127d-4c94-a921-33ad4c57f1db.png)
+
+![image](https://user-images.githubusercontent.com/33422437/213663215-79657e02-9d3a-4bf4-96dd-7e8a5e89d9ae.png)
+
+The first one triggeres entering the section and the section one stopping when the next block section is occupied. We repeat this for every block section to complete the track controller. We should have six sensor events in total when done.
+
+![image](https://user-images.githubusercontent.com/33422437/213663728-18c765a6-3deb-4a21-9365-f09e9a326ea5.png)
+
+# Coaster Train
+A `Coaster Train` resembles a single train running multiple cars on the track. An example train is provided. Important values to set are the following: 
+- `Enable Phyiscs`: Defines if the train is affected by the track.
+- `Roll Coefficient`: Defines the rolling resistance of the train.
+- `Axis Definitions`: Define where the wheel axis are positioned on the track relative to the previous axis.
+
+After placing down all trains, the controller needs to be updated. It is simply done by enabling and disabling the component to refresh the `OnValidate` method. As an example, we are able to place two trains onto the track, which should be placed at the end of each Block section.
+
+![image](https://user-images.githubusercontent.com/33422437/213665412-3b5e80da-a207-465d-a663-f6df82c4470e.png)
+
+# Running the coaster
+Just press play and the coaster should work.
