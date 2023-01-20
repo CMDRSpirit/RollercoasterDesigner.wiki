@@ -64,7 +64,7 @@ Currently, every `Track Section` can be configure to affect a train by accelerat
 
 ![image](https://user-images.githubusercontent.com/33422437/213665953-e3004c9a-1914-4b98-9bd1-1d5e8e768606.png)
 
-For bothlifthill sections:
+For both lifthill sections:
 
 ![image](https://user-images.githubusercontent.com/33422437/213666132-74b547b6-122f-439f-be52-41d031878939.png)
 
@@ -72,6 +72,7 @@ and the final breakrun:
 
 ![image](https://user-images.githubusercontent.com/33422437/213666305-8bc028d3-9b98-4487-8cf6-76778813680a.png)
 
+**Note: The acceleration and breaking numbers are in [m/s^2] and need to be larger than the acceleration of the train due to gravity.**
 
 # Track Controller
 To control our coaster, we use the `Simple Track Controller` component and add it to the same game object as the `Coaster Track`.
