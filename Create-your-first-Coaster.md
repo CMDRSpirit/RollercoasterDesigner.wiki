@@ -91,7 +91,7 @@ For the station, we configure the sensors the following way.
 
 ![image](https://user-images.githubusercontent.com/33422437/213663215-79657e02-9d3a-4bf4-96dd-7e8a5e89d9ae.png)
 
-The first one triggeres entering the section and the section one stopping when the next block section is occupied. We repeat this for every block section to complete the track controller. We should have six sensor events in total when done.
+The first one triggeres entering the section and the second one stopping when the next block section is occupied. We repeat this for every block section to complete the track controller. We should have six sensor events in total when done.
 
 ![image](https://user-images.githubusercontent.com/33422437/213663728-18c765a6-3deb-4a21-9365-f09e9a326ea5.png)
 
