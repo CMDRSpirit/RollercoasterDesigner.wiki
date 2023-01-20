@@ -22,9 +22,36 @@ For this example, we make a 10m section.
 
 ![image](https://user-images.githubusercontent.com/33422437/213487334-825a27b0-d434-48b8-bd41-e1be646ad339.png)
 
-## Curve
+## Lifthill
+Next, we want to create a lifthill. As this requires a new segment, we add one by selecting the `Coaster Track` and clicking `+ Section`.
+As an example lifthill, we create a 180 degrees helix to the right. We do this by creating a segment with 3 nodes like so:
+
+![image](https://user-images.githubusercontent.com/33422437/213656326-db1d5082-eab0-45b2-87f8-3b1602b4a8d7.png)
+
+The current spline system fits the track to every node, which means we need to define an `End Slope` for the track segment. After widening the curve by adding another node, we get a reasonable lifthill.
+
+![image](https://user-images.githubusercontent.com/33422437/213657119-de3e2b55-0053-4bdb-88c4-7944e5ad0842.png)
+
+## Coaster track
+After the lifthill, normally the actual coaster track begin. We add another `Track Section` and shape the track as desired. For this example, we add slope, followed by a banked curve.
+
+![image](https://user-images.githubusercontent.com/33422437/213657811-97e53b51-4d13-4adc-83d5-ddc19097bba2.png)
+
+The banked curve is done by adding a few Roll nodes and changing the angle of them as desired.
+
+## Brake run
+We now add another section resembling the brake run.
+
+![image](https://user-images.githubusercontent.com/33422437/213658283-7bfe2ef3-e553-43cb-954b-9043cefa9ef2.png)
+
+After that we can press `Close Track` when selecting the `Coaster Track` and shape the final segment. As you might notice, the `End Slope` is quite large when connection the last piece to the first one. This is due to the spline processing. To improve the final curve, we can manually set the start slope of the first `Track Section` to something more reasonable, like `(0, 0, 4)`. The result might look like this.
+
+![image](https://user-images.githubusercontent.com/33422437/213659518-f6d33b27-e392-457d-9818-d906261f6c00.png)
+
+## Track types
+After the track is finished, we can change the different segment types to define where the station, brakes, ie. are.
+
 
 ### TODO
-- Track completion
 - Track controller
 - Trains
