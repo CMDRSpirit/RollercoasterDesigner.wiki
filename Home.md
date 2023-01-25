@@ -2,3 +2,6 @@
 
 Welcome to the Rollercoaster Simulation API Wiki.
 This page will guide you through all important sections to use the API inside Unity.
+
+- **[Getting Started](https://github.com/CMDRSpirit/RollercoasterDesigner/wiki/Getting-Started)**
+- **[Create your first Coaster](https://github.com/CMDRSpirit/RollercoasterDesigner/wiki/Create-your-first-Coaster)**
