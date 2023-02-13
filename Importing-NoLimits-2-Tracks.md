@@ -64,3 +64,5 @@ Now you get a lot of `Split Here` buttons, which will split the track into two p
 Now you have defined all segments. Next, you can proceed with the steps explained on the
 [Your first Coaster](https://github.com/CMDRSpirit/RollercoasterDesigner/wiki/Create-your-first-Coaster#track-types)
 page. After doing this, the import process is done!!!
+
+**NOTE: I don't know if the exported lightwave object already contains a heartline. If it seems so for your track, you have to create your `Track Description` with a `Heartline` of zero.
