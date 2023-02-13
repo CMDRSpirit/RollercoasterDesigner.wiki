@@ -48,7 +48,7 @@ Next, set the file path to where your .obj file is located and setup the `Skip V
 
 `Scale`: Just rescales the coaster.
 
-You should now have a coaster in view.
+Press `Load OBJ` and you should see a coaster in view.
 
 ![image](https://user-images.githubusercontent.com/33422437/218436865-77eb1420-0759-4ac4-a46f-aa317bcb9d10.png)
 
