@@ -52,6 +52,8 @@ You should now have a coaster in view.
 
 ![image](https://user-images.githubusercontent.com/33422437/218436865-77eb1420-0759-4ac4-a46f-aa317bcb9d10.png)
 
+**Note: The last segment is always missing for some reason, but we can just click `Close Track` to fix this after step 4**
+
 ## 4. Define segments and track behaviour
 We still lack the defintion of track segments and block zones. Select the main track and go into `Split Mode` by looking at the top left and disable the buttons and axis handles.
 
