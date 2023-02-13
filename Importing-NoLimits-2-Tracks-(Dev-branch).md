@@ -44,7 +44,7 @@ Next, set the file path to where your .obj file is located and setup the `Skip V
 
 ![image](https://user-images.githubusercontent.com/33422437/218436409-b02df5f6-65cd-4905-b41c-162fdefaa526.png)
 
-`Skip Vertices`: Defines the resolution of the reconstructed spline. 25 roughly equals 1 node every 5m. Go for 10 to get a better fit, but the 3D editor will be very slow when trying to edit the track.
+`Skip Vertices`: Defines the resolution of the reconstructed spline. 25 roughly equals 1 node every 5m. Go for 10 to get a better fit, but the 3D editor may be hard to use with many nodes.
 
 `Scale`: Just rescales the coaster.
 
