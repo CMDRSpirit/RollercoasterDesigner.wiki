@@ -33,7 +33,7 @@ Select the main track, go into edit mode and delete the 4 end cap faces of the m
 
 ![image](https://user-images.githubusercontent.com/33422437/218434174-1dfa312b-3066-4630-ae36-2c3e4b5b058b.png)
 
-Then go to `File -> Export -> Wavefront (.obj)` and store it somewhere relative to your root folder of the Unity project (This is where the `Assets` folder is located). I suggest a folder structure like `NL2/*CoasterName*/*.obj`. This way as it is not in the Assets folder, it gets not loaded by Unity. We also don't need the files after importing.
+Then go to `File -> Export -> Wavefront (.obj)` and store it somewhere relative to your root folder of the Unity project (This is where the `Assets` folder is located). I suggest a folder structure like `NL2/*CoasterName*/*.obj`. This way it is not in the Assets folder and it gets not loaded by Unity. We also don't need the files after importing.
 
 Done with Blender!!!
 
