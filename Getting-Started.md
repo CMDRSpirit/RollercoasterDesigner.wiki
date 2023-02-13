@@ -33,7 +33,9 @@ To define the track mesh, heartline and secondary objects, like brakes, wheels, 
 
 The `Track Width` is used for drawing the track gizmo in the editor and no where else.
 
-The `Track Mesh` is the mesh that drives the spline mesh generation. It is a 1m model (+z-direction) and has no constraints on other axis. (**NOTE: Mesh length extraction WIP and hopefully will remove the length restriction.**)
+The `Track Mesh` is the mesh that drives the spline mesh generation. It is an arbitrary length model (+z-direction) and has no constraints on other axis.
+
+The `Track Length` parameter is used to tell the generator the length of the `Track Mesh`.
 
 For secondary objects, we use a `Track Object`, which consists of a normal Unity prefab that is placed at `Distance` meters apart with an initial `Offset` in meters relative to the start of the `TrackSegment`.
 
