@@ -96,7 +96,7 @@ The first one triggeres entering the section and the second one stopping when th
 ![image](https://user-images.githubusercontent.com/33422437/213663728-18c765a6-3deb-4a21-9365-f09e9a326ea5.png)
 
 There is also an `Auto place sensor events` button, which does the work for you ;)
-You only have to ensure your nodes are placed correctly. (Dev branch)
+You only have to ensure your nodes are placed correctly.
 
 # Coaster Train
 A `Coaster Train` resembles a single train running multiple cars on the track. An example train is provided. Important values to set are the following: 
